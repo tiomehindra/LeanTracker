@@ -21,6 +21,7 @@ import com.leantrack.app.data.FoodItem
 import com.leantrack.app.data.FoodLog
 import com.leantrack.app.domain.*
 import java.time.LocalDate
+import androidx.compose.runtime.*
 
 private val meals = listOf("Breakfast", "Lunch", "Dinner", "Snacks")
 
