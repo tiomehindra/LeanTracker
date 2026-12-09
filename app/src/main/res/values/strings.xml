@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Add res/values-in/strings.xml for Indonesian. Navigation labels and notification text are
+     already resource-based; remaining on-screen literals are listed in README (Localization). -->
+<resources>
+    <string name="app_name">LEAN TRACK</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_workout">Workout</string>
+    <string name="nav_nutrition">Nutrition</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_profile">Profile</string>
+    <string name="channel_name">Reminders</string>
+    <string name="notif_weight_title">Weigh-in</string>
+    <string name="notif_weight_text">Weigh yourself after waking up and using the bathroom, before eating or drinking.</string>
+    <string name="notif_lunch_title">Lunch</string>
+    <string name="notif_lunch_text">Log your lunch and check your protein target.</string>
+    <string name="notif_workout_title">Workout today</string>
+    <string name="notif_workout_text">Your session is scheduled. Warm up, keep 2–3 reps in reserve.</string>
+    <string name="notif_habits_title">Daily check-in</string>
+    <string name="notif_habits_text">Review today\'s habit checklist before the day ends.</string>
+</resources>
